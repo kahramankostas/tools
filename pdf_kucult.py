@@ -90,7 +90,7 @@ def pdf_kucult(girdi: Path, cikti: Path, kalite: int, max_boyut: int,
             pass
 
     # Aynı olan nesneleri birleştir, kullanılmayanları at
-    writer.compress_identical_objects(remove_identicals=True, remove_orphans=True)
+    writer.compress_identical_objects()
 
     if metadata_sil:
         writer.metadata = None
